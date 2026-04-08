@@ -2,6 +2,7 @@
 ## Title: LootDaddy
 ## Notes: BiS + Loot Tracking
 ## Author: Grienke
+## Version: 1.0
 
 LootDaddy.lua
 LootVSDRMQ.lua
