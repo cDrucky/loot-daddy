@@ -1,0 +1,10 @@
+## Interface: 120001
+## Title: LootDaddy
+## Notes: BiS + Loot Tracking
+## Author: Grienke
+
+LootDaddy.lua
+LootVSDRMQ.lua
+Roster.lua
+Logic.lua
+UI.lua
