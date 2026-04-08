@@ -2,11 +2,11 @@ local addonName, LD = ...
 LD.logic = LD.logic or {}
 
 -- Returns a list of eligible players for a boss, based on current spec
-function LD.logic:GetEligiblePlayers(bossName)
+function LD.Logic:GetEligiblePlayers(bossName)
     local group = LD.Roster:GetGroup()
     local eligible = {}
 
-    local bisItems = LD.data.BiS[bossName] or {}
+    local bisItems = LD.Data.BiS[bossName] or {}
 
     for player, info in pairs(group) do
         -- Only count current spec
@@ -19,12 +19,12 @@ function LD.logic:GetEligiblePlayers(bossName)
 end
 
 -- Prints eligible players for a specific boss and loot item
-function LD.logic:PrintEligiblePlayersForBoss(itemName, bossName)
+function LD.Logic:PrintEligiblePlayersForBoss(itemID, itemName)
     local eligible = {}
 
     -- Look for players eligible for this boss
     local group = LD.Roster:GetGroup()
-    local bisItems = LD.data.BiS[bossName] or {}
+    local bisItems = LD.Data.BiS[bossName] or {}
 
     for player, info in pairs(group) do
         -- Only consider players whose current spec has this loot
@@ -80,7 +80,7 @@ frame:SetScript("OnEvent", function(self, event, ...)
     end
 end)
 
-function LD.logic:GetMyBiSItems()
+function LD.Logic:GetMyBiSItems()
     local items = {}
 
     local group = LD.Roster:GetGroup()

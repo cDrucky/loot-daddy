@@ -129,8 +129,8 @@ LD.Data.BiS = {
     },  
     [249302] = {},  -- Inescapable Reach
     [249276] = {    -- Grimoire Of The Eternal Light
-        WARLOCK = {"Affliction"}
-        EVOKER {"Devastation", "Augmentation"}
+        WARLOCK = {"Affliction"},
+        EVOKER = {"Devastation", "Augmentation"}
     },  
     [249308] = {},  -- Despotic Raiment
     [249314] = {},  -- Twisted Twilight Sash
@@ -162,7 +162,7 @@ LD.Data.BiS = {
         EVOKER = {"Devastation", "Augmentation"},
         MAGE = {"Arcane", "Frost", "Fire"},
         PRIEST = {"Shadow", "Discipline"},
-        SHAMAN = {"Elemental"}
+        SHAMAN = {"Elemental"},
         WARLOCK = {"Demonology", "Destruction"}
     },  
     [249280] = {},  -- Emblazoned Sunglaive
@@ -212,7 +212,7 @@ LD.Data.BiS = {
         DEMONHUNTER = {"Devourer"},
         MAGE = {"Fire"},
         PRIEST = {"Shadow", "Holy"},
-        SHAMAN = {"Elemental", "Restoration"}
+        SHAMAN = {"Elemental", "Restoration"},
         WARLOCK = {"Demonology", "Destruction"},
         EVOKER = {"Preservation"},
         DRUID = {"Restoration"},
@@ -252,7 +252,7 @@ LD.Data.BiS = {
     [249914] = {},  -- Oblivion Guise
     [249915] = {},  -- Extinction Guards
     [249920] = {    -- Eye Of Midnight
-        WARRIOR = {"Fury"}
+        WARRIOR = {"Fury"},
         WARLOCK = {"Demonology"},
         SHAMAN = {"Enhancement"},
         PRIEST = {"Shadow", "Discipline"},
@@ -271,7 +271,7 @@ LD.Data.BiS = {
         PRIEST = {"Holy"},
         PALADIN = {"Retribution"},
         MAGE = {"Frost", "Fire"},
-        HUNTER = {"Beast Mastery", "Marksmanship", "Survival"}
+        HUNTER = {"Beast Mastery", "Marksmanship", "Survival"},
         MONK = {"Mistweaver"},
         DRUID = {"Restoration"},
         DEMONHUNTER = {"Havoc"},
