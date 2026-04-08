@@ -88,3 +88,5 @@ https://www.wowhead.com/item=249807/the-eternal-egg
 https://www.wowhead.com/item=249283/belomelorn-the-shattered-talon
 https://www.wowhead.com/item=249284/belorens-swift-talon
 https://www.wowhead.com/item=249921/thalassian-dawnguard
+https://www.wowhead.com/item=249368/eternal-voidsong-chain?bonus=12806
+https://www.wowhead.com/item=250247/amulet-of-the-abyssal-hymn?bonus=12806

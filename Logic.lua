@@ -80,3 +80,29 @@ frame:SetScript("OnEvent", function(self, event, ...)
     end
 end)
 
+function LD.logic:GetMyBiSItems()
+    local items = {}
+
+    local group = LD.Roster:GetGroup()
+
+    -- find yourself
+    for player, info in pairs(group) do
+        if UnitName("player") == player then
+            local class = info.class
+            local spec = info.spec
+
+            for itemID, classes in pairs(LD.Data.BiS) do
+                local specs = classes[class]
+                if specs then
+                    for _, s in ipairs(specs) do
+                        if s == spec then
+                            table.insert(items, itemID)
+                        end
+                    end
+                end
+            end
+        end
+    end
+
+    return items
+end
